@@ -1,7 +1,7 @@
 {
    "name": "process_manager",
    "type": "module",
-   "version": "1.2.36+p11700",
+   "version": "1.2.37+p11800",
    "description": "(AppBuilder) a micro service to manage our process tasks",
    "main": "app.js",
    "author": "Johnny Hausman",
